@@ -1,0 +1,6 @@
+@ICICBANK.BankAccounts.API_MicroService_HostAddress = http://localhost:5085
+
+GET {{ICICBANK.BankAccounts.API_MicroService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
